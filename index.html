@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Catch Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f8f9;
+    --surface: #ffffff;
+    --ink: #1a2230;
+    --ink-soft: #52606f;
+    --ink-faint: #8694a3;
+    --accent: #a8750a;
+    --accent-soft: #fdf1da;
+    --border: #e4e7ea;
+    --font-display: 'Sora', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b2236;
+      --surface: #17344f;
+      --ink: #ffffff;
+      --ink-soft: #a9c1d6;
+      --ink-faint: #6f8aa3;
+      --accent: #ffc93c;
+      --accent-soft: #2a3f52;
+      --border: #2a4762;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #0b2236;
+    --surface: #17344f;
+    --ink: #ffffff;
+    --ink-soft: #a9c1d6;
+    --ink-faint: #6f8aa3;
+    --accent: #ffc93c;
+    --accent-soft: #2a3f52;
+    --border: #2a4762;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible, .toc a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 6rem;
+  }
+
+  header.masthead { margin-bottom: 3rem; }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 1.25rem;
+  }
+
+  h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    margin: 0 0 0.75rem;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+
+  .dek {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    color: var(--ink-soft);
+    margin: 0 0 1.5rem;
+    max-width: 60ch;
+  }
+
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.5rem;
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    color: var(--ink-faint);
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+  }
+
+  .meta-row strong { color: var(--ink-soft); font-weight: 600; }
+
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.4rem 1.6rem;
+    margin-bottom: 3rem;
+  }
+
+  nav.toc h2 {
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin: 0 0 0.85rem;
+  }
+
+  nav.toc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+
+  @media (min-width: 560px) {
+    nav.toc ol { grid-template-columns: 1fr 1fr; }
+  }
+
+  nav.toc a {
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--ink-soft);
+    display: flex;
+    gap: 0.6rem;
+  }
+
+  nav.toc a:hover { color: var(--accent); }
+
+  nav.toc .num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    min-width: 1.4em;
+  }
+
+  section { padding: 2.1rem 0; border-top: 1px solid var(--border); }
+  section:first-of-type { border-top: none; padding-top: 0; }
+
+  section .num {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+  }
+
+  h2 {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    margin: 0.4rem 0 0.9rem;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  section p { margin: 0 0 1rem; max-width: 66ch; color: var(--ink); }
+  section p:last-child { margin-bottom: 0; }
+  section p.soft { color: var(--ink-soft); }
+
+  ul.plain { margin: 0 0 1rem; padding-left: 1.2rem; max-width: 66ch; }
+  ul.plain li { margin-bottom: 0.5rem; }
+  ul.plain li:last-child { margin-bottom: 0; }
+
+  .fields { display: grid; gap: 0.9rem; margin: 1.2rem 0; }
+
+  .field {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.9rem 1.1rem;
+    display: grid;
+    grid-template-columns: minmax(140px, 190px) 1fr;
+    gap: 0.3rem 1rem;
+    align-items: baseline;
+  }
+
+  @media (max-width: 540px) {
+    .field { grid-template-columns: 1fr; }
+  }
+
+  .field dt { font-family: var(--font-display); font-size: 0.82rem; font-weight: 600; color: var(--ink); }
+  .field dd { margin: 0; font-size: 0.96rem; color: var(--ink-soft); }
+
+  .contact-card {
+    background: var(--accent-soft);
+    border-radius: 14px;
+    padding: 1.4rem 1.6rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .contact-card p { margin: 0; color: var(--ink); max-width: 40ch; }
+  .contact-card a {
+    font-family: var(--font-display);
+    font-weight: 600;
+    text-decoration: none;
+    background: var(--accent);
+    color: #1a2230;
+    padding: 0.65rem 1.1rem;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+  .contact-card a:hover { opacity: 0.92; }
+
+  footer.page-footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    color: var(--ink-faint);
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <span class="eyebrow">Privacy Policy</span>
+    <h1>Deep Catch</h1>
+    <p class="dek">
+      Deep Catch is a relaxing, idle fishing game. This page explains, in
+      plain language, exactly what the app stores, why, and how to have it
+      deleted.
+    </p>
+    <div class="meta-row">
+      <span><strong>Effective:</strong> December 9, 2026</span>
+      <span><strong>Applies to:</strong> Deep Catch (mobile app)</span>
+      <span><strong>Developer:</strong> RNA Games</span>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2>On this page</h2>
+    <ol>
+      <li><a href="#collect"><span class="num">01</span>Information we collect</a></li>
+      <li><a href="#use"><span class="num">02</span>How we use it</a></li>
+      <li><a href="#storage"><span class="num">03</span>Storage &amp; security</a></li>
+      <li><a href="#sharing"><span class="num">04</span>Sharing &amp; third parties</a></li>
+      <li><a href="#payments"><span class="num">05</span>Payments &amp; purchases</a></li>
+      <li><a href="#retention"><span class="num">06</span>Retention &amp; deletion</a></li>
+      <li><a href="#children"><span class="num">07</span>Children's privacy</a></li>
+      <li><a href="#choices"><span class="num">08</span>Your choices</a></li>
+      <li><a href="#changes"><span class="num">09</span>Changes to this policy</a></li>
+    </ol>
+  </nav>
+
+  <section id="collect">
+    <span class="num">01</span>
+    <h2>Information we collect</h2>
+    <p>
+      Deep Catch has no login screen. On first launch, it creates an
+      anonymous account for your device automatically. We collect only what's
+      needed to run the game:
+    </p>
+    <dl class="fields">
+      <div class="field">
+        <dt>Anonymous device ID</dt>
+        <dd>A random identifier created when you first open the app. It is not tied to your name, email, or any other real-world identity.</dd>
+      </div>
+      <div class="field">
+        <dt>Gameplay data</dt>
+        <dd>Your coins, pearls, golden scales, fishing depth, crew, equipment levels, fish collection, and settings — the save data needed to pick up where you left off, and to back it up to the cloud.</dd>
+      </div>
+      <div class="field">
+        <dt>Gameplay events</dt>
+        <dd>A small number of lightweight events — such as when a session starts, a new depth is unlocked, a Voyage is started, or a purchase completes — tied to your anonymous device ID. These help us understand how the game is played so we can balance and improve it.</dd>
+      </div>
+      <div class="field">
+        <dt>Purchase history</dt>
+        <dd>If you buy anything in the Shop (see Payments &amp; purchases below), we store which item you bought and when, plus a one-time verification token Google issues for that purchase — used only to confirm the purchase is genuine. We never see your card number or other payment details.</dd>
+      </div>
+    </dl>
+    <p class="soft">
+      We do not collect your real name, email address, phone number,
+      location, contacts, or photos. Deep Catch does not show advertisements
+      and contains no advertising SDKs.
+    </p>
+  </section>
+
+  <section id="use">
+    <span class="num">02</span>
+    <h2>How we use it</h2>
+    <ul class="plain">
+      <li>To save your progress locally on your device and, if you have a connection, back it up so it can be recovered if you reinstall or switch devices.</li>
+      <li>To fetch balance settings that let us tune the game's economy over time without requiring an app update.</li>
+      <li>To understand, in aggregate, which parts of the game are played and how, so we can improve it.</li>
+      <li>To verify in-app purchases are genuine before granting their reward.</li>
+    </ul>
+  </section>
+
+  <section id="storage">
+    <span class="num">03</span>
+    <h2>Storage &amp; security</h2>
+    <p>
+      Your primary save lives locally on your device. A backup copy, along
+      with the events and purchase records described above, is stored in a
+      Postgres database hosted by Supabase, our backend provider. Access is
+      restricted by row-level security so your anonymous account can only
+      ever read or change its own data — no one else's save or purchase
+      history is reachable through the app's account, even in principle.
+    </p>
+  </section>
+
+  <section id="sharing">
+    <span class="num">04</span>
+    <h2>Sharing &amp; third parties</h2>
+    <p>
+      We do not sell, rent, or share your data with advertisers or data
+      brokers. Our only external processors are Supabase, which stores
+      gameplay data on our behalf, and Google Play, which processes your
+      purchases and, when our server checks with them, confirms each
+      purchase is genuine. Neither uses your data for their own purposes.
+    </p>
+  </section>
+
+  <section id="payments">
+    <span class="num">05</span>
+    <h2>Payments &amp; purchases</h2>
+    <p>
+      Deep Catch is free to download and play. It separately offers optional
+      in-app purchases — a permanent income upgrade, one-time bundles, and
+      consumable Pearl packs, a virtual in-game currency with no cash value,
+      usable only inside the app. Every purchase is handled entirely by the
+      Google Play Store — we never see, receive, or store your card number
+      or other payment details. The store keeps its own record of the
+      transaction under its own privacy policy.
+    </p>
+    <p>
+      When you buy something, our server confirms the purchase directly with
+      Google before granting its reward, using only the purchase record
+      Google provides (which item, when, and a one-time verification token)
+      — never your payment method.
+    </p>
+    <p class="soft">
+      Refunds are handled by Google Play under its own refund policies, not
+      directly by us. Pearls already spent in-app are non-refundable.
+    </p>
+  </section>
+
+  <section id="retention">
+    <span class="num">06</span>
+    <h2>Retention &amp; deletion</h2>
+    <p>
+      Your data is kept for as long as your anonymous account exists — there
+      is currently no automatic expiry. Uninstalling the app (or clearing its
+      data) removes your local save immediately, but a cloud backup copy, if
+      one was made, isn't automatically erased. To have your cloud data
+      permanently deleted, contact us using the details below; we'll confirm
+      and remove it within a reasonable time.
+    </p>
+  </section>
+
+  <section id="children">
+    <span class="num">07</span>
+    <h2>Children's privacy</h2>
+    <p>
+      Deep Catch is not directed at children under 13, and we do not
+      knowingly collect personal information from them. The app does not ask
+      for age, real names, or contact details from any user.
+    </p>
+  </section>
+
+  <section id="choices">
+    <span class="num">08</span>
+    <h2>Your choices</h2>
+    <ul class="plain">
+      <li>Turn sound, music, or vibration on or off at any time from the Settings screen.</li>
+      <li>Uninstalling the app stops all further data collection, but an existing cloud backup isn't automatically erased — request deletion (above) to remove it.</li>
+      <li>Request a copy or deletion of your data at any time using the contact details below.</li>
+    </ul>
+  </section>
+
+  <section id="changes">
+    <span class="num">09</span>
+    <h2>Changes to this policy</h2>
+    <p>
+      If this policy changes, we'll update the effective date at the top of
+      this page. Continued use of the app after a change means you accept
+      the updated policy.
+    </p>
+  </section>
+
+  <section id="contact">
+    <span class="num">10</span>
+    <h2>Contact us</h2>
+    <div class="contact-card">
+      <p>Questions, or a deletion request? Reach the developer directly.</p>
+      <a href="mailto:rna.games.office@gmail.com">rna.games.office@gmail.com</a>
+    </div>
+  </section>
+
+  <footer class="page-footer">
+    Deep Catch — RNA Games.
+  </footer>
+</div>
+</body>
+</html>
