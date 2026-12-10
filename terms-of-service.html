@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Catch Terms of Service</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f8f9;
+    --surface: #ffffff;
+    --ink: #1a2230;
+    --ink-soft: #52606f;
+    --ink-faint: #8694a3;
+    --accent: #a8750a;
+    --accent-soft: #fdf1da;
+    --border: #e4e7ea;
+    --font-display: 'Sora', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b2236;
+      --surface: #17344f;
+      --ink: #ffffff;
+      --ink-soft: #a9c1d6;
+      --ink-faint: #6f8aa3;
+      --accent: #ffc93c;
+      --accent-soft: #2a3f52;
+      --border: #2a4762;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #0b2236;
+    --surface: #17344f;
+    --ink: #ffffff;
+    --ink-soft: #a9c1d6;
+    --ink-faint: #6f8aa3;
+    --accent: #ffc93c;
+    --accent-soft: #2a3f52;
+    --border: #2a4762;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible, .toc a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 6rem;
+  }
+
+  header.masthead { margin-bottom: 3rem; }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 1.25rem;
+  }
+
+  h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    margin: 0 0 0.75rem;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+
+  .dek {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    color: var(--ink-soft);
+    margin: 0 0 1.5rem;
+    max-width: 60ch;
+  }
+
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.5rem;
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    color: var(--ink-faint);
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+  }
+
+  .meta-row strong { color: var(--ink-soft); font-weight: 600; }
+
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.4rem 1.6rem;
+    margin-bottom: 3rem;
+  }
+
+  nav.toc h2 {
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin: 0 0 0.85rem;
+  }
+
+  nav.toc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+
+  @media (min-width: 560px) {
+    nav.toc ol { grid-template-columns: 1fr 1fr; }
+  }
+
+  nav.toc a {
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--ink-soft);
+    display: flex;
+    gap: 0.6rem;
+  }
+
+  nav.toc a:hover { color: var(--accent); }
+
+  nav.toc .num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    min-width: 1.4em;
+  }
+
+  section { padding: 2.1rem 0; border-top: 1px solid var(--border); }
+  section:first-of-type { border-top: none; padding-top: 0; }
+
+  section .num {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+  }
+
+  h2 {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    margin: 0.4rem 0 0.9rem;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  section p { margin: 0 0 1rem; max-width: 66ch; color: var(--ink); }
+  section p:last-child { margin-bottom: 0; }
+  section p.soft { color: var(--ink-soft); }
+
+  ul.plain { margin: 0 0 1rem; padding-left: 1.2rem; max-width: 66ch; }
+  ul.plain li { margin-bottom: 0.5rem; }
+  ul.plain li:last-child { margin-bottom: 0; }
+
+  .contact-card {
+    background: var(--accent-soft);
+    border-radius: 14px;
+    padding: 1.4rem 1.6rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .contact-card p { margin: 0; color: var(--ink); max-width: 40ch; }
+  .contact-card a {
+    font-family: var(--font-display);
+    font-weight: 600;
+    text-decoration: none;
+    background: var(--accent);
+    color: #1a2230;
+    padding: 0.65rem 1.1rem;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+  .contact-card a:hover { opacity: 0.92; }
+
+  footer.page-footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    color: var(--ink-faint);
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <span class="eyebrow">Terms of Service</span>
+    <h1>Deep Catch</h1>
+    <p class="dek">
+      The plain-language rules for using Deep Catch, including what your
+      purchases cover and what to expect from the game.
+    </p>
+    <div class="meta-row">
+      <span><strong>Effective:</strong> December 9, 2026</span>
+      <span><strong>Applies to:</strong> Deep Catch (mobile app)</span>
+      <span><strong>Developer:</strong> RNA Games</span>
+      <span><a href="index.html">Privacy Policy →</a></span>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2>On this page</h2>
+    <ol>
+      <li><a href="#acceptance"><span class="num">01</span>Acceptance of these terms</a></li>
+      <li><a href="#license"><span class="num">02</span>The app &amp; your license</a></li>
+      <li><a href="#purchases"><span class="num">03</span>Purchases &amp; refunds</a></li>
+      <li><a href="#pearls"><span class="num">04</span>Pearls &amp; permanent items</a></li>
+      <li><a href="#warranty"><span class="num">05</span>No warranty</a></li>
+      <li><a href="#liability"><span class="num">06</span>Limitation of liability</a></li>
+      <li><a href="#termination"><span class="num">07</span>Suspension &amp; termination</a></li>
+      <li><a href="#changes"><span class="num">08</span>Changes to these terms</a></li>
+    </ol>
+  </nav>
+
+  <section id="acceptance">
+    <span class="num">01</span>
+    <h2>Acceptance of these terms</h2>
+    <p>
+      By downloading, installing, or opening Deep Catch, you agree to these
+      terms. If you don't agree, please don't use the app — and if you've
+      made a purchase, refunds are available through the Google Play Store
+      (see Purchases &amp; refunds below).
+    </p>
+  </section>
+
+  <section id="license">
+    <span class="num">02</span>
+    <h2>The app &amp; your license</h2>
+    <p>
+      We grant you a personal, non-transferable, non-exclusive license to
+      install and use Deep Catch on your own devices, for as long as you
+      comply with these terms. The app, its design, and its content remain
+      the property of RNA Games — using the app gives you a license to use
+      it, not ownership of the software itself.
+    </p>
+  </section>
+
+  <section id="purchases">
+    <span class="num">03</span>
+    <h2>Purchases &amp; refunds</h2>
+    <p>
+      Deep Catch is free to download and play. It separately offers optional
+      in-app purchases — a permanent income upgrade, one-time bundles, and
+      consumable Pearl packs. Every price shown at checkout is set and
+      charged by the Google Play Store — we never handle your payment
+      details directly (see our <a href="index.html">Privacy Policy</a>).
+    </p>
+    <ul class="plain">
+      <li>Refunds are granted according to Google Play's own refund policies and time windows, not by us directly.</li>
+      <li>To request a refund, use Google Play's own refund process (Play Store → Order History).</li>
+      <li>We're happy to help troubleshoot a problem with the app itself — contact us below — but the refund transaction itself goes through Google Play.</li>
+    </ul>
+  </section>
+
+  <section id="pearls">
+    <span class="num">04</span>
+    <h2>Pearls &amp; permanent items</h2>
+    <p>
+      Pearls are an optional, purely in-game virtual currency, sold in fixed
+      packs at the price shown in the Shop. Golden Rod, Starter Pack, and
+      Captain's Log are one-time permanent purchases. All of these:
+    </p>
+    <ul class="plain">
+      <li>Have no cash value, cannot be redeemed, exchanged, or transferred for real money, and can only be used inside Deep Catch.</li>
+      <li>Are non-refundable once spent or applied — for example, Pearls spent on an upgrade — even though the original purchase transaction itself may still qualify for a refund under Google Play's standard refund policy while eligible.</li>
+      <li>Are credited to your account only after we independently confirm the purchase with Google's own systems — if that confirmation fails for any reason after you've been charged, contact us below and we'll help make it right.</li>
+      <li>May have their pack sizes or prices changed for future purchases; anything you already own is not affected by such a change.</li>
+    </ul>
+  </section>
+
+  <section id="warranty">
+    <span class="num">05</span>
+    <h2>No warranty</h2>
+    <p>
+      Deep Catch is provided "as is." We work to keep it running smoothly,
+      but the game depends on third-party infrastructure (Supabase, the
+      Google Play Store, and purchase-verification systems) outside our
+      direct control, so we can't guarantee uninterrupted availability,
+      error-free operation, or that your save or Pearl balance will never be
+      affected by a bug or outage.
+    </p>
+  </section>
+
+  <section id="liability">
+    <span class="num">06</span>
+    <h2>Limitation of liability</h2>
+    <p>
+      To the extent permitted by law, RNA Games is not liable for indirect,
+      incidental, or consequential damages arising from your use of the app,
+      including loss of progress or save data. Our total liability for any
+      claim relating to the app is limited to the amount you've spent on
+      in-app purchases in the preceding twelve months.
+    </p>
+  </section>
+
+  <section id="termination">
+    <span class="num">07</span>
+    <h2>Suspension &amp; termination</h2>
+    <p>
+      You can stop using the app at any time by uninstalling it; see our
+      <a href="index.html">Privacy Policy</a> for how to request deletion of
+      your data.
+    </p>
+  </section>
+
+  <section id="changes">
+    <span class="num">08</span>
+    <h2>Changes to these terms</h2>
+    <p>
+      If these terms change, we'll update the effective date at the top of
+      this page. Continued use of the app after a change means you accept
+      the updated terms.
+    </p>
+  </section>
+
+  <section id="contact">
+    <span class="num">09</span>
+    <h2>Contact us</h2>
+    <div class="contact-card">
+      <p>Questions about these terms, or a refund/purchase issue?</p>
+      <a href="mailto:rna.games.office@gmail.com">rna.games.office@gmail.com</a>
+    </div>
+  </section>
+
+  <footer class="page-footer">
+    Deep Catch — RNA Games.
+  </footer>
+</div>
+</body>
+</html>
